@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support / サポート — StarForecast</title>
+<meta name="description" content="StarForecast support. Ask questions and report issues through GitHub Issues, plus answers on where the weather data comes from, what the verdicts mean, the Bortle setting, and restoring a purchase.">
+<style>
+  :root{
+    color-scheme: light dark;
+    --bg:#ffffff; --fg:#1a1a1a; --link:#0a5aa8; --muted:#5a5f66; --rule:#767676; --card:#f4f6f8;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#121212; --fg:#e8e8e8; --link:#7fc4ff; --muted:#a9b0b8; --rule:#767676; --card:#1c1f22; }
+  }
+  body{ background:var(--bg); color:var(--fg);
+        font-family:-apple-system,"Hiragino Sans",system-ui,sans-serif; line-height:1.8;
+        max-width:720px; margin:0 auto; padding:24px; }
+  h1{ font-size:1.5rem; line-height:1.45; }
+  h2{ font-size:1.2rem; margin-top:2.2em; border-bottom:1px solid var(--rule); padding-bottom:.2em; }
+  h3{ font-size:1.05rem; margin-top:1.7em; }
+  h4{ font-size:1rem; margin-top:1.4em; }
+  a{ color:var(--link); }
+  /* opacity は使わない: 祖先の opacity は子孫リンクの実効コントラストまで下げるため（色で表現する） */
+  .muted{ color:var(--muted); }
+  hr{ border:none; border-top:1px solid var(--rule); margin:2.5em 0; }
+  nav{ font-size:.95rem; }
+  nav.site{ margin-bottom:.3em; }
+  nav.lang{ margin-bottom:2em; }
+  .cta{ display:inline-block; padding:.6em 1.2em; border:1px solid var(--rule); border-radius:10px;
+        text-decoration:none; font-weight:600; margin:.4em 0; }
+  .notice{ background:var(--card); border-left:4px solid var(--rule); border-radius:8px;
+           padding:.4em 1em; margin:2.5em 0; }
+  ul{ padding-left:1.2em; }
+</style>
+</head>
+<body>
+<h1>Support / サポート — StarForecast</h1>
+
+<nav class="site"><a href="./index.html">Home / トップ</a> ・ <a href="./privacy.html">Privacy / プライバシー</a> ・ <a href="./terms.html">Terms / 利用規約</a> ・ <a href="./support.html">Support / サポート</a></nav>
+<nav class="lang"><a href="#en">English</a> | <a href="#ja">日本語</a></nav>
+
+<section id="en" lang="en">
+<h2>English</h2>
+<p class="muted">Last updated: 2026-08-18</p>
+
+<h3>Contact</h3>
+<p>Bug reports, feature requests, and questions all go to the same place. We read everything that arrives there and reply on the issue itself.</p>
+<p><a class="cta" href="https://github.com/todamasao/starforecast-legal/issues/new">Ask a question / report an issue (GitHub Issues)</a></p>
+<p class="muted">A GitHub account is required to open an issue. If you do not have one, you can create it in a few minutes.</p>
+
+<h3>Frequently asked questions</h3>
+
+<h4>Where does the weather data come from?</h4>
+<p>From Apple Weather (WeatherKit). When the app fetches a forecast, the coordinates of the place are sent to Apple's service, which returns the weather data. The developer runs no server and receives nothing. See the <a href="./privacy.html">Privacy Policy</a> for details.</p>
+
+<h4>Does the app need a network connection?</h4>
+<p>Yes, to fetch or refresh a forecast — that request goes to Apple's WeatherKit service. Once a forecast has been loaded you can keep reading it offline, but it will not update until you are connected again.</p>
+
+<h4>What do the three verdict levels mean?</h4>
+<p>The app condenses the night into one of three levels: good, fair, or poor. The verdict comes from the hourly observing score — which combines layered cloud cover, visibility, humidity, precipitation, wind, moonlight, and your light-pollution setting — together with how long the best stretch of the night lasts. The hourly strip below the verdict shows how the night evolves.</p>
+
+<h4>Another weather app says clear — why does StarForecast show a warning?</h4>
+<p>Often because of high, thin clouds (cirrus). Apps that show only total cloud cover can present such a night as clear, but a cirrus veil noticeably dims the stars. StarForecast looks at cloud cover in three altitude layers and flags nights where high cloud is the problem, so a "clear" night that would disappoint at the eyepiece is marked down.</p>
+
+<h4>What is the Bortle setting on a spot?</h4>
+<p>An estimate of the light pollution at that spot, on the standard 1–9 Bortle scale (1 = pristine dark sky, 9 = inner city). Choosing a preset — city, suburb, or mountains — sets a reasonable starting value, and you can adjust it at any time. It affects the score, so setting it close to reality makes the forecast more useful.</p>
+
+<h4>The forecast said good, but the sky was cloudy.</h4>
+<p>That can happen. Everything the app shows is a forecast, and forecasts are sometimes wrong — especially several nights ahead. Scores for the nearest nights are based on fresher data and are the most reliable. Please treat the display as reference information, as described in the <a href="./terms.html">Terms of Use</a>.</p>
+
+<h4>What can I do without the one-time purchase?</h4>
+<p>The core answer is free: the verdict and score for tonight, the forecast for the next few nights, your current location plus one saved spot, and the meteor shower and moon calendar. The one-time purchase unlocks unlimited saved spots, the extended multi-night outlook, notifications, the home and lock screen widget, and the hourly layered cloud detail.</p>
+
+<h4>Is it a subscription?</h4>
+<p>No. It is a single, one-time purchase. There is no auto-renewal and no recurring charge.</p>
+
+<h4>How do I restore my purchase?</h4>
+<p>A "Restore Purchases" button is available in Settings and on the purchase screen. Tap either one while signed in with the same Apple Account you used for the purchase. If the purchase still does not come back, please open an issue at the link above.</p>
+
+<h4>How do notifications work?</h4>
+<p>They are off by default. If you turn them on, the app can post an evening notification when tonight looks good, and a reminder the day before a meteor shower peak. Both are local notifications scheduled on your device; no server is involved.</p>
+
+<h4>Do I have to allow location access?</h4>
+<p>No. Location permission only enables the forecast for your current position. You can instead save a spot by picking a point on the map or entering coordinates, and the app works the same way for that spot.</p>
+
+<h4>Which devices are supported?</h4>
+<p>iPhone and iPad running iOS 18 or later.</p>
+
+<h4>How should I report a problem?</h4>
+<p>Open an issue at the link above and include your device model, your iOS version, the spot (rough region is enough) and, if the numbers look wrong, the night and hour in question. That is usually enough to reproduce it.</p>
+</section>
+
+<hr>
+
+<section id="ja" lang="ja">
+<h2>日本語</h2>
+<p class="muted">最終更新日: 2026-08-18</p>
+
+<h3>お問い合わせ窓口</h3>
+<p>不具合のご報告・ご要望・ご質問は、すべて以下の窓口で受け付けています。いただいた内容はすべて確認し、そのIssue上で返信します。</p>
+<p><a class="cta" href="https://github.com/todamasao/starforecast-legal/issues/new">サポート窓口に質問・報告する（GitHub Issues）</a></p>
+<p class="muted">Issueの作成にはGitHubアカウントが必要です。お持ちでない場合は数分で作成できます。</p>
+
+<h3>よくある質問</h3>
+
+<h4>気象データはどこから来ていますか？</h4>
+<p>Apple Weather（WeatherKit）から提供されます。予報を取得する際、対象地点の座標が Apple のサービスに送信され、気象データが返されます。開発者はサーバーを持たず、何も受け取りません。詳しくは<a href="./privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+<h4>通信は必要ですか？</h4>
+<p>予報の取得・更新には必要です（通信先は Apple の WeatherKit サービスです）。一度読み込んだ予報はオフラインでも閲覧できますが、再び接続するまで更新されません。</p>
+
+<h4>3段階の判定は何を意味しますか？</h4>
+<p>その夜の観測条件を「良い・まずまず・不向き」の3段階に要約したものです。判定は毎時の観測スコア（層別の雲量・視程・湿度・降水確率・風速・月明かり・光害設定を合成した値）と、条件の良い時間帯がどれだけ続くかから決まります。判定の下の毎時ストリップで、夜の推移を確認できます。</p>
+
+<h4>他の天気アプリでは晴れなのに、警告が出るのはなぜですか？</h4>
+<p>多くの場合、高層の薄い雲（巻雲）が原因です。総雲量だけを表示するアプリではそのような夜が晴れに見えることがありますが、巻雲のベールは星を目に見えて暗くします。本アプリは雲量を高度3層に分けて見ており、高層雲が問題になる夜には警告を付けて減点します。</p>
+
+<h4>スポットの「ボートル値」とは何ですか？</h4>
+<p>その地点の光害の程度の推定値で、標準的なボートルスケール（1〜9。1=最も暗い空、9=都心）で設定します。プリセット（市街地・郊外・山間）を選ぶと妥当な初期値が入り、いつでも調整できます。スコアに影響するため、実態に近い値にするほど予報が実用的になります。</p>
+
+<h4>「良い」と出ていたのに曇りました。</h4>
+<p>起こりえます。本アプリの表示はすべて予報であり、予報は外れることがあります（特に数夜先ほど不確実です）。直近の夜ほど新しいデータに基づくため信頼性が高くなります。<a href="./terms.html">利用規約</a>に記載のとおり、参考情報としてご覧ください。</p>
+
+<h4>App内課金なしでは何ができますか？</h4>
+<p>核心部分は無料で使えます。今夜の判定とスコア、直近数夜の予報、現在地+保存1地点、流星群と月のカレンダーです。買い切りの購入で、保存地点の無制限化、より先までの夜別予報、通知、ホーム/ロック画面ウィジェット、時間別の層別雲量詳細が解放されます。</p>
+
+<h4>サブスクリプションですか？</h4>
+<p>いいえ。1回のみの買い切りです。自動更新や継続的な請求はありません。</p>
+
+<h4>購入を復元するには？</h4>
+<p>「購入を復元」ボタンは、設定画面と購入画面の2か所にあります。購入時と同じApple Accountでサインインした状態で、どちらかをタップしてください。それでも戻らない場合は、上記の窓口からご連絡ください。</p>
+
+<h4>通知はどのように動きますか？</h4>
+<p>初期状態ではオフです。オンにすると、今夜の条件が良い日の夕方のお知らせと、流星群極大日の前日のお知らせを受け取れます。どちらも端末内で予約されるローカル通知で、サーバーは関与しません。</p>
+
+<h4>位置情報の許可は必須ですか？</h4>
+<p>いいえ。位置情報の許可は「現在地の予報」を使うためだけのものです。許可しない場合でも、地図で地点を選ぶか緯度経度を入力してスポットを保存すれば、同じように利用できます。</p>
+
+<h4>対応機種は？</h4>
+<p>iOS 18以降のiPhone・iPadです。</p>
+
+<h4>不具合はどう報告すればよいですか？</h4>
+<p>上記の窓口から、端末の機種・iOSのバージョン・対象のスポット（おおまかな地域で構いません）、数値がおかしい場合は対象の夜と時刻を添えてお知らせください。再現の手がかりとしてはこれで十分なことがほとんどです。</p>
+</section>
+
+<aside class="notice">
+<p lang="en">The observing conditions shown by this app are forecasts and are provided for reference only. Actual sky conditions may differ. Please do not rely on them alone for decisions that involve your safety, such as travelling to remote locations at night.</p>
+<p lang="ja">本アプリが表示する観測条件は予報であり、参考情報として提供されるものです。実際の空の状態と異なる場合があります。夜間に遠隔地へ出かけるなど、安全に関わる判断を本アプリの表示のみに頼って行わないでください。</p>
+</aside>
+
+<p class="muted">© 2026 StarForecast</p>
+</body>
+</html>

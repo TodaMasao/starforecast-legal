@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StarForecast — Stargazing Weather / 星空予報</title>
+<meta name="description" content="StarForecast is an iPhone app that answers whether the stars will be visible tonight. Weather data comes from Apple Weather (WeatherKit); the developer runs no server and collects nothing.">
+<style>
+  :root{
+    color-scheme: light dark;
+    --bg:#ffffff; --fg:#1a1a1a; --link:#0a5aa8; --muted:#5a5f66; --rule:#767676; --card:#f4f6f8;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#121212; --fg:#e8e8e8; --link:#7fc4ff; --muted:#a9b0b8; --rule:#767676; --card:#1c1f22; }
+  }
+  body{ background:var(--bg); color:var(--fg);
+        font-family:-apple-system,"Hiragino Sans",system-ui,sans-serif; line-height:1.8;
+        max-width:720px; margin:0 auto; padding:24px; }
+  h1{ font-size:1.5rem; line-height:1.45; }
+  h2{ font-size:1.2rem; margin-top:2.2em; border-bottom:1px solid var(--rule); padding-bottom:.2em; }
+  h3{ font-size:1.05rem; margin-top:1.7em; }
+  h4{ font-size:1rem; margin-top:1.4em; }
+  a{ color:var(--link); }
+  /* opacity は使わない: 祖先の opacity は子孫リンクの実効コントラストまで下げるため（色で表現する） */
+  .muted{ color:var(--muted); }
+  hr{ border:none; border-top:1px solid var(--rule); margin:2.5em 0; }
+  nav{ font-size:.95rem; }
+  nav.site{ margin-bottom:.3em; }
+  nav.lang{ margin-bottom:2em; }
+  .cta{ display:inline-block; padding:.6em 1.2em; border:1px solid var(--rule); border-radius:10px;
+        text-decoration:none; font-weight:600; margin:.4em 0; }
+  .notice{ background:var(--card); border-left:4px solid var(--rule); border-radius:8px;
+           padding:.4em 1em; margin:2.5em 0; }
+  ul{ padding-left:1.2em; }
+</style>
+</head>
+<body>
+<h1>StarForecast — Stargazing Weather / 星空予報</h1>
+
+<nav class="site"><a href="./index.html">Home / トップ</a> ・ <a href="./privacy.html">Privacy / プライバシー</a> ・ <a href="./terms.html">Terms / 利用規約</a> ・ <a href="./support.html">Support / サポート</a></nav>
+<nav class="lang"><a href="#en">English</a> | <a href="#ja">日本語</a></nav>
+
+<section id="en" lang="en">
+<h2>English</h2>
+
+<p>StarForecast is an iPhone app that answers one question the moment you open it: will the stars be visible tonight? It combines an hourly weather forecast — including cloud cover split into low, mid, and high layers — with astronomical calculations for twilight and moonlight, and shows tonight's outlook as a simple three-level verdict together with the best observing window. It is a one-time purchase with no subscription.</p>
+
+<p>Weather data is provided by Apple Weather (WeatherKit). The developer runs no server of their own, and the app requires no account and contains no advertising, tracking, or analytics SDK.</p>
+
+<h3>Documents</h3>
+<ul>
+  <li><a href="./privacy.html">Privacy Policy</a></li>
+  <li><a href="./terms.html">Terms of Use</a></li>
+  <li><a href="./support.html">Support</a></li>
+</ul>
+
+<h3>Contact</h3>
+<p>Bug reports, requests, and questions are handled through GitHub Issues.</p>
+<p><a class="cta" href="https://github.com/todamasao/starforecast-legal/issues/new">Ask a question / report an issue (GitHub Issues)</a></p>
+</section>
+
+<hr>
+
+<section id="ja" lang="ja">
+<h2>日本語</h2>
+
+<p>StarForecast（星空予報）は、開いた瞬間に「今夜、星は見えるか」に答えるiPhoneアプリです。低層・中層・高層に分けた雲量を含む毎時の天気予報と、薄明・月明かりの天文計算を組み合わせ、今夜の見通しを3段階の判定と最良観測窓として表示します。買い切りで、サブスクリプションはありません。</p>
+
+<p>気象データは Apple Weather（WeatherKit）から提供されます。開発者は独自サーバーを持たず、アカウント登録は不要で、広告・トラッキング・分析SDKは一切組み込まれていません。</p>
+
+<h3>ドキュメント</h3>
+<ul>
+  <li><a href="./privacy.html">プライバシーポリシー</a></li>
+  <li><a href="./terms.html">利用規約</a></li>
+  <li><a href="./support.html">サポート</a></li>
+</ul>
+
+<h3>お問い合わせ</h3>
+<p>不具合のご報告・ご要望・ご質問は GitHub Issues で受け付けています。</p>
+<p><a class="cta" href="https://github.com/todamasao/starforecast-legal/issues/new">サポート窓口に質問・報告する（GitHub Issues）</a></p>
+</section>
+
+<aside class="notice">
+<p lang="en">The observing conditions shown by this app are forecasts and are provided for reference only. Actual sky conditions may differ. Please do not rely on them alone for decisions that involve your safety, such as travelling to remote locations at night.</p>
+<p lang="ja">本アプリが表示する観測条件は予報であり、参考情報として提供されるものです。実際の空の状態と異なる場合があります。夜間に遠隔地へ出かけるなど、安全に関わる判断を本アプリの表示のみに頼って行わないでください。</p>
+</aside>
+
+<p class="muted">© 2026 StarForecast</p>
+</body>
+</html>
