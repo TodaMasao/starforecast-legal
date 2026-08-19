@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy / プライバシーポリシー — StarForecast</title>
-<meta name="description" content="StarForecast privacy policy. The developer runs no server and collects nothing. The only network communication is with Apple's WeatherKit service, which receives location coordinates to return a forecast.">
+<meta name="description" content="StarForecast privacy policy. The developer runs no server and collects nothing. Network communication is limited to Apple's services: WeatherKit for forecasts and Apple's geocoding service when you search a place by name.">
 <style>
   :root{
     color-scheme: light dark;
@@ -45,13 +45,13 @@
 <p class="muted">Last updated: 2026-08-18</p>
 
 <h3>1. Overview</h3>
-<p>StarForecast does not collect any user information that the developer can access. No account is required, the developer operates no server of their own, and no advertising, tracking, or analytics SDK is included. The app is, however, not completely offline: to obtain a weather forecast it communicates with Apple's WeatherKit service, as described below. That is the app's only network communication.</p>
+<p>StarForecast does not collect any user information that the developer can access. No account is required, the developer operates no server of their own, and no advertising, tracking, or analytics SDK is included. The app is, however, not completely offline: to obtain a weather forecast it communicates with Apple's WeatherKit service, as described below. It also uses Apple's geocoding service if you search for a place by name when adding a spot. Those two are the app's only network communications, and both are with Apple, not with the developer.</p>
 
 <h3>2. Weather data and Apple WeatherKit</h3>
 <p>Weather forecasts are provided by Apple Weather (WeatherKit). Each time the app requests a forecast, the geographic coordinates of the place being forecast — your current location, or the coordinates of a spot you have saved — are sent to Apple's WeatherKit service, which returns the weather data for that place. This request goes to Apple, not to the developer; the developer has no server and never receives your location or any other data. Apple's handling of these requests is governed by Apple's own policies: see <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a> and <a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather data sources and attribution</a>.</p>
 
 <h3>3. Location</h3>
-<p>If you grant location permission, the app uses your current location for one purpose only: fetching the forecast for where you are and computing the astronomical times (twilight, moonrise and moonset) for that place. Granting permission is optional — you can instead save observing spots by picking a point on the map or entering coordinates by hand. Location data and saved spots are stored only on your device. They are not uploaded anywhere, except that coordinates are sent to Apple's WeatherKit service when a forecast is requested, as described in section 2.</p>
+<p>If you grant location permission, the app uses your current location for one purpose only: fetching the forecast for where you are and computing the astronomical times (twilight, moonrise and moonset) for that place. Granting permission is optional — you can instead save observing spots by searching for a place by name or entering coordinates by hand. Location data and saved spots are stored only on your device. They are not uploaded anywhere, except that coordinates are sent to Apple's WeatherKit service when a forecast is requested, and a place name you type is sent to Apple's geocoding service to turn it into coordinates, as described in section 2.</p>
 
 <h3>4. What stays on your device</h3>
 <p>Everything the app stores — your saved observing spots, their light-pollution (Bortle) settings, your preferences, and your unlock state — is written only inside the app's own area on your device. The app has no cloud sync of its own, and neither the developer nor any third party can reach this data.</p>
@@ -80,13 +80,13 @@
 <p class="muted">最終更新日: 2026-08-18</p>
 
 <h3>1. 基本方針</h3>
-<p>StarForecast（以下「本アプリ」）は、開発者がアクセスできる形でのユーザー情報を一切収集しません。アカウント登録は不要で、開発者は独自サーバーを運用しておらず、広告・トラッキング・分析SDKは一切組み込まれていません。ただし、本アプリは完全なオフラインではありません。天気予報を取得するために、次項で説明するとおり Apple の WeatherKit サービスと通信します。本アプリが行う外部通信はこれだけです。</p>
+<p>StarForecast（以下「本アプリ」）は、開発者がアクセスできる形でのユーザー情報を一切収集しません。アカウント登録は不要で、開発者は独自サーバーを運用しておらず、広告・トラッキング・分析SDKは一切組み込まれていません。ただし、本アプリは完全なオフラインではありません。天気予報を取得するために、次項で説明するとおり Apple の WeatherKit サービスと通信します。また、スポット追加時に地名で検索した場合は、その検索語を Apple のジオコーディングサービスに送信します。本アプリが行う外部通信はこの2つだけで、いずれも通信相手は Apple であり開発者ではありません。</p>
 
 <h3>2. 気象データと Apple WeatherKit</h3>
 <p>天気予報は Apple Weather（WeatherKit）から提供されます。本アプリが予報を取得するたびに、予報の対象となる地点の座標（現在地、または保存したスポットの緯度経度）が Apple の WeatherKit サービスに送信され、その地点の気象データが返されます。この通信の相手は Apple であり、開発者ではありません。開発者はサーバーを持たず、位置情報を含むいかなるデータも受け取りません。Apple 側での取り扱いは Apple 自身のポリシーに従います。<a href="https://www.apple.com/legal/privacy/jp/ja/">Apple プライバシーポリシー</a>および<a href="https://weatherkit.apple.com/legal-attribution.html">Apple Weather のデータソースと帰属表示</a>をご覧ください。</p>
 
 <h3>3. 位置情報</h3>
-<p>位置情報の利用を許可いただいた場合、現在地は「いまいる場所の予報の取得」と「その地点の天文時刻（薄明・月の出入り）の計算」のためだけに使用します。許可は任意です。許可しない場合でも、地図で地点を選ぶか緯度経度を手入力してスポットを保存すればご利用いただけます。位置情報と保存したスポットは端末内にのみ保存されます。第2項のとおり予報取得時に座標が Apple の WeatherKit サービスへ送信されることを除き、外部にアップロードされることはありません。</p>
+<p>位置情報の利用を許可いただいた場合、現在地は「いまいる場所の予報の取得」と「その地点の天文時刻（薄明・月の出入り）の計算」のためだけに使用します。許可は任意です。許可しない場合でも、地名で検索するか緯度経度を手入力してスポットを保存すればご利用いただけます。位置情報と保存したスポットは端末内にのみ保存されます。第2項のとおり、予報取得時に座標が Apple の WeatherKit サービスへ、地名検索時に入力語が Apple のジオコーディングサービスへ送信されることを除き、外部にアップロードされることはありません。</p>
 
 <h3>4. 端末内に保存されるもの</h3>
 <p>本アプリが保存するもの（保存した観測スポット、その光害（ボートル値）設定、各種設定、購入状態）は、すべてお使いの端末内のアプリ領域にのみ書き込まれます。アプリ独自のクラウド同期はなく、開発者を含む第三者がこれらのデータにアクセスすることはできません。</p>
